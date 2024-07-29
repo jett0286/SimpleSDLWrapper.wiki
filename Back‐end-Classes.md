@@ -1,0 +1,1 @@
+These are the classes that power Simple SDL Wrapper, hidden to users. 
